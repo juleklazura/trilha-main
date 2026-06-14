@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "trilha"
+version = "1.0.0"
+description = "Jogo de Trilha (Nine Men's Morris) com IA baseada em Minimax Alpha-Beta"
+readme = "README_PYTHON.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.0",
+]
+
+[project.scripts]
+trilha = "trilha.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["trilha*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.coverage.run]
+source = ["trilha"]
+omit = ["tests/*"]

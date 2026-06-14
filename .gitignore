@@ -1,0 +1,37 @@
+# Variáveis de ambiente (NUNCA versionar)
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/settings.json
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Qodo / outras ferramentas
+.qodo/
